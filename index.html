@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web3 打赏罐 - Sepolia 测试网</title>
+    <style>
+        body { font-family: sans-serif; display: flex; flex-direction: column; align-items: center; padding-top: 50px; background-color: #f4f7f6; }
+        .card { background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); width: 350px; text-align: center; }
+        button { width: 100%; padding: 10px; margin: 10px 0; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+        #connectBtn { background-color: #f3ba2f; color: black; }
+        #tipBtn { background-color: #03a9f4; color: white; }
+        input { width: 90%; padding: 10px; margin: 10px 0; border: 1px solid #ddd; border-radius: 5px; }
+        .status { font-size: 0.8rem; color: #666; margin-top: 10px; word-break: break-all; }
+        .balance-tag { font-size: 1.5rem; color: #333; margin: 20px 0; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h2>🏺 我的打赏罐</h2>
+        <div id="balanceDisplay" class="balance-tag">余额: -- ETH</div>
+        
+        <button id="connectBtn">1. 连接 MetaMask</button>
+        
+        <div id="actionArea" style="display:none;">
+            <input type="number" id="tipAmount" placeholder="输入打赏金额 (ETH)" step="0.01">
+            <button id="tipBtn">2. 发送打赏</button>
+        </div>
+
+        <div id="status" class="status">提示：请确保 MetaMask 切换至 Sepolia 网络</div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
